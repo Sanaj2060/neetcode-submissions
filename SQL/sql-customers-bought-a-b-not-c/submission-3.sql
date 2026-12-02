@@ -1,0 +1,2 @@
+-- Write your query below
+SELECT DISTINCT C.customer_id, C.customer_name FROM CUSTOMERS C JOIN ORDERS O1 ON O1.customer_id = C.customer_id AND O1.PRODUCT_NAME = 'A' JOIN ORDERS O2 ON O2.customer_id = C.customer_id AND O2.PRODUCT_NAME = 'B' LEFT JOIN ORDERS O3 ON O3.customer_id = C.customer_id AND O3.PRODUCT_NAME = 'C' WHERE O3.customer_id IS NULL ORDER BY customer_name;
